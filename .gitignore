@@ -1,0 +1,14 @@
+# Ignore all executable files
+*.exe
+
+# Optional: Ignore temporary files and editor configs
+*.log
+*.out
+*.o
+*.obj
+*.class
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
